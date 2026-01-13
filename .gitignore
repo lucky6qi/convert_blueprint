@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Generated PDFs (optional - remove if you want to track output files)
+*_blueprint.pdf
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
